@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@300;400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-oswald: "Oswald", sans-serif;
+  --color-accent: #B08D6A;
+  --color-accent-hover: #9c7a59;
+}
+
+@keyframes float {
+  0% { transform: translateY(0rem); }
+  50% { transform: translateY(-0.75rem); }
+  100% { transform: translateY(0rem); }
+}
+
+.float-anim {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  display: flex;
+  animation: marquee 25s linear infinite;
+  width: max-content;
+}
+
+/* Custom scrollbar to keep layout premium */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1c1917; /* stone-900 */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #44403c; /* stone-700 */
+  border-radius: 9px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B08D6A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+

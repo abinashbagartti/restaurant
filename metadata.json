@@ -1,0 +1,6 @@
+{
+  "name": "LaVision Studio",
+  "description": "Infrastructures Digitales Premium — Sites Web, Écosystèmes Notion & Systèmes IA d'acquisition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
